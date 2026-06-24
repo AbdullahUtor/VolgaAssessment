@@ -1,0 +1,22 @@
+﻿# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# NuGet
+packages/
+*.nupkg
+
+# Secrets
+appsettings.Production.json
+appsettings.Staging.json
+
+# OS
+Thumbs.db
+.DS_Store
+/VolgaAssessment/VolgaAssessment/appsettings.json
+/VolgaAssessment/VolgaAssessment/appsettings.Development.json
